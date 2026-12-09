@@ -18,6 +18,8 @@ interface SolutionFront {
   description: string
   capabilities: string[]
   Visual: React.ComponentType
+  externalUrl?: string
+  externalLabel?: string
 }
 
 const SOLUTIONS: SolutionFront[] = [
@@ -98,6 +100,8 @@ const SOLUTIONS: SolutionFront[] = [
       'Inteligência comercial e automação SDR integrada ao CRM',
     ],
     Visual: VerusGovernanceVisual,
+    externalUrl: 'https://verus-hub.vercel.app/apresentacao',
+    externalLabel: 'Acessar apresentação do Verus',
   },
 ]
 
@@ -195,7 +199,7 @@ export const SolutionsSection: React.FC = () => {
                       ))}
                     </ul>
 
-                    <div className="mt-7">
+                    <div className="mt-7 flex flex-wrap items-center gap-5">
                       <a
                         href="#contato"
                         className="group inline-flex items-center gap-2 text-[13.5px] font-semibold text-[#087BF5] hover:text-[#0B132B] transition-colors"
@@ -203,6 +207,18 @@ export const SolutionsSection: React.FC = () => {
                         <span>Conhecer o {solution.name}</span>
                         <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </a>
+
+                      {solution.externalUrl && (
+                        <a
+                          href={solution.externalUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0B132B] hover:bg-[#087BF5] text-[12.5px] font-semibold text-white transition-colors"
+                        >
+                          <span>{solution.externalLabel}</span>
+                          <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                        </a>
+                      )}
                     </div>
                   </div>
 
