@@ -49,16 +49,16 @@ export const HeroSection: React.FC = () => {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#00B8E8]" />
             </span>
             <span className="font-mono text-[10.5px] sm:text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#AAB5C5]">
-              STRATA INTELLIGENCE <span className="text-[#F2E43B] mx-1">//</span> LEAD WITH INTELLIGENCE
+              STRATA INTELLIGENCE <span className="text-[#F2E43B] mx-1">//</span> LIDERE COM INTELIGÊNCIA
             </span>
           </div>
 
           {/* Monumental Display Headline */}
           <h1 className="font-display font-extrabold text-[clamp(2.75rem,6.4vw,5.4rem)] leading-[0.98] tracking-[-0.038em] text-white">
-            SEE BEYOND
+            ALÉM DOS
             <br />
             <span className="bg-gradient-to-r from-white via-[#D8EEFF] to-[#00B8E8] bg-clip-text text-transparent">
-              DATA.
+              DADOS.
             </span>
           </h1>
 

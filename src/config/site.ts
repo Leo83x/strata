@@ -24,8 +24,7 @@ export const SITE_CONFIG = {
   navigation: [
     { label: 'Plataforma', href: '#plataforma' },
     { label: 'Soluções', href: '#solucoes' },
-    { label: 'Tecnologia', href: '#tecnologia' },
-    { label: 'Empresa', href: '#empresa' },
+    { label: 'Visão', href: '#visao' },
     { label: 'Contato', href: '#contato' },
   ],
   /**

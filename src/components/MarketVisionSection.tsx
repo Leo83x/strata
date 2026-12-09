@@ -154,7 +154,10 @@ export const MarketVisionSection: React.FC = () => {
     `${buildCurve(arr)} L ${xStep[arr.length - 1]} 210 L ${xStep[0]} 210 Z`
 
   return (
-    <section className="relative py-24 lg:py-36 bg-[#070E20] text-white overflow-hidden border-t border-white/[0.06]">
+    <section
+      id="visao"
+      className="relative py-24 lg:py-36 bg-[#070E20] text-white overflow-hidden border-t border-white/[0.06]"
+    >
       {/* Dramatic subtle light horizon behind platform */}
       <div
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1100px] h-[620px] pointer-events-none"

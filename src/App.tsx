@@ -3,10 +3,7 @@ import { Navbar } from './components/Navbar'
 import { HeroSection } from './components/HeroSection'
 import { ConnectionsSection } from './components/ConnectionsSection'
 import { SolutionsSection } from './components/SolutionsSection'
-import { ArtificialIntelligenceSection } from './components/ArtificialIntelligenceSection'
 import { MarketVisionSection } from './components/MarketVisionSection'
-import { AudienceSection } from './components/AudienceSection'
-import { DifferentiatorsSection } from './components/DifferentiatorsSection'
 import { ContactSection } from './components/ContactSection'
 import { Footer } from './components/Footer'
 
@@ -26,10 +23,7 @@ export const App: React.FC = () => {
         <HeroSection />
         <ConnectionsSection />
         <SolutionsSection />
-        <ArtificialIntelligenceSection />
         <MarketVisionSection />
-        <AudienceSection />
-        <DifferentiatorsSection />
         <ContactSection />
       </main>
 

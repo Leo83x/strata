@@ -1,12 +1,12 @@
 import React from 'react'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, Play } from 'lucide-react'
 import { Reveal } from './Reveal'
 import {
   FieldIntelligenceVisual,
+  GovernanceVisual,
   MarketIntelligenceVisual,
   PricingIntelligenceVisual,
   ProductIntelligenceVisual,
-  VerusGovernanceVisual,
 } from './SolutionVisuals'
 
 interface SolutionFront {
@@ -15,11 +15,11 @@ interface SolutionFront {
   name: string
   category: string
   shortDescription: string
+  problem: string
   description: string
   capabilities: string[]
+  videoLabel: string
   Visual: React.ComponentType
-  externalUrl?: string
-  externalLabel?: string
 }
 
 const SOLUTIONS: SolutionFront[] = [
@@ -27,47 +27,55 @@ const SOLUTIONS: SolutionFront[] = [
     id: 'solucao-prisma360',
     number: '01',
     name: 'PRISMA 360',
-    category: 'Inteligência fiscal e de mercado',
-    shortDescription: 'Inteligência fiscal, análise de mercado e otimização de preços.',
+    category: 'Inteligência de mercado, preços e competitividade',
+    shortDescription: 'Enxergar o mercado, preços e oportunidades que estavam ocultos.',
+    problem:
+      'Empresas observam preços isolados, mas não conseguem enxergar onde agir, por que agir nem como a concorrência se movimenta.',
     description:
-      'Plataforma de inteligência que integra dados fiscais, comerciais e de mercado para revelar oportunidades, identificar distorções de preços, analisar a competitividade e apoiar decisões estratégicas de precificação e posicionamento comercial.',
+      'Transforme dados fiscais e informações de mercado em inteligência estratégica para o seu negócio. O Prisma 360 consolida e analisa informações de diferentes fontes para revelar movimentos de mercado, oportunidades comerciais, diferenças de preços e tendências de competitividade — sem que você precise realizar integrações ou tratamentos técnicos de dados.',
     capabilities: [
-      'Integração de dados fiscais, comerciais e de mercado',
-      'Identificação de distorções de preços e análise competitiva',
-      'Apoio estratégico à precificação e posicionamento comercial',
+      'Consolidação e tratamento de dados feitos integralmente pela Strata',
+      'Leitura clara de diferenças de preços, categorias e competitividade',
+      'Decisões de precificação e posicionamento com maior precisão',
     ],
+    videoLabel: 'Espaço reservado · Vídeo de demonstração do Prisma 360',
     Visual: PricingIntelligenceVisual,
   },
   {
     id: 'solucao-pulse',
     number: '02',
     name: 'PULSE',
-    category: 'Inteligência de clientes e carteira',
+    category: 'Inteligência de clientes e gestão de carteira',
     shortDescription:
-      'Inteligência de clientes, gestão de carteira e identificação de oportunidades comerciais.',
+      'Entender uma carteira inteira e identificar quais clientes merecem atenção e ação.',
+    problem:
+      'Equipes comerciais têm histórico de vendas, mas dificuldade para decidir quais clientes priorizar, o que oferecer e quando abordar.',
     description:
       'Plataforma de inteligência e gestão de carteira que transforma dados de clientes em prioridades e oportunidades comerciais. Analisa o potencial da base, identifica riscos, recomenda ações e orienta estratégias para aumentar a produtividade, a retenção e os resultados comerciais.',
     capabilities: [
-      'Análise de potencial da base e segmentação de carteira',
-      'Identificação de riscos de retenção e prioridades comerciais',
-      'Recomendação de ações para produtividade e resultado',
+      'Leitura de potencial da base e segmentação inteligente de carteira',
+      'Identificação antecipada de riscos de retenção e prioridades',
+      'Recomendação clara de ações para produtividade comercial',
     ],
+    videoLabel: 'Espaço reservado · Vídeo de demonstração do Pulse',
     Visual: ProductIntelligenceVisual,
   },
   {
     id: 'solucao-atlas-one',
     number: '03',
     name: 'ATLAS ONE',
-    category: 'Inteligência territorial',
-    shortDescription:
-      'Inteligência territorial, análise geográfica e otimização da cobertura comercial.',
+    category: 'Inteligência territorial e cobertura comercial',
+    shortDescription: 'Enxergar o território, a cobertura e as oportunidades geográficas.',
+    problem:
+      'Operações distribuídas perdem tração por falta de visibilidade sobre onde há lacunas de cobertura, concentração ou potencial regional.',
     description:
       'Plataforma de inteligência geográfica e territorial que transforma dados de mercado em visão estratégica sobre regiões, cobertura e oportunidades. Permite analisar a distribuição de clientes e pontos de venda, identificar áreas de potencial, avaliar presença comercial e apoiar decisões de expansão, cobertura e distribuição.',
     capabilities: [
-      'Distribuição geográfica de clientes e pontos de venda',
+      'Distribuição geográfica de clientes, canais e pontos de venda',
       'Mapeamento de áreas de potencial e presença comercial',
-      'Apoio a decisões de expansão, cobertura e distribuição',
+      'Apoio estratégico a decisões de expansão, cobertura e distribuição',
     ],
+    videoLabel: 'Espaço reservado · Vídeo de demonstração do Atlas One',
     Visual: MarketIntelligenceVisual,
   },
   {
@@ -75,33 +83,38 @@ const SOLUTIONS: SolutionFront[] = [
     number: '04',
     name: 'TRACE',
     category: 'Execução e auditoria em campo',
-    shortDescription: 'Gestão de operações em campo, auditoria e validação de execução.',
+    shortDescription:
+      'Transformar o que acontece no campo em evidências, controle e inteligência operacional.',
+    problem:
+      'Fotos e informações coletadas em campo chegam de forma informal e dispersa, dificultando o controle da execução nos pontos de venda.',
     description:
       'Plataforma de gestão, monitoramento e inteligência de operações em campo. Organiza atividades, registra evidências, valida execuções e acompanha indicadores de desempenho, proporcionando visibilidade sobre o que acontece nos pontos de venda e permitindo transformar dados de campo em ações corretivas e decisões operacionais.',
     capabilities: [
-      'Organização de atividades e registro de evidências em campo',
+      'Organização de atividades e registro estruturado de evidências',
       'Validação de execuções e auditoria nos pontos de venda',
-      'Conversão de dados de campo em ações corretivas',
+      'Conversão de dados de campo em ações corretivas rápidas',
     ],
+    videoLabel: 'Espaço reservado · Vídeo de demonstração do Trace',
     Visual: FieldIntelligenceVisual,
   },
   {
-    id: 'solucao-verus',
+    id: 'solucao-trustbase',
     number: '05',
-    name: 'VERUS',
-    category: 'Governança de dados e inteligência comercial',
+    name: 'TRUSTBASE',
+    category: 'Governança de contatos, validação e inteligência SDR',
     shortDescription:
-      'Governança de dados, saneamento de contatos e inteligência comercial.',
+      'Transformar uma base desorganizada em dados confiáveis e oportunidades comerciais.',
+    problem:
+      'Bases comerciais com duplicidades, telefones compartilhados e conflitos de carteira travam a operação e geram atrito entre canais.',
     description:
       'Plataforma de governança, saneamento e enriquecimento de dados comerciais. Estrutura e valida informações de empresas, contatos e canais de comunicação, identifica inconsistências e duplicidades, organiza processos de revisão e potencializa operações de prospecção, qualificação e relacionamento por meio de inteligência comercial e automação SDR.',
     capabilities: [
       'Saneamento, validação e enriquecimento de dados comerciais',
-      'Detecção de inconsistências, duplicidades e fila de revisão',
-      'Inteligência comercial e automação SDR integrada ao CRM',
+      'Detecção de inconsistências, duplicidades e fila de revisão segura',
+      'Proteção de carteira e inteligência SDR integrada ao CRM',
     ],
-    Visual: VerusGovernanceVisual,
-    externalUrl: 'https://verus-hub.vercel.app/apresentacao',
-    externalLabel: 'Acessar apresentação do Verus',
+    videoLabel: 'Espaço reservado · Vídeo de demonstração do Trustbase',
+    Visual: GovernanceVisual,
   },
 ]
 
@@ -174,7 +187,7 @@ export const SolutionsSection: React.FC = () => {
                         {solution.number}
                       </span>
                       <span className="w-8 h-px bg-[#0B132B]/20" />
-                      <span className="font-mono text-[11px] font-semibold tracking-[0.2em] text-[#45546D] uppercase">
+                      <span className="font-mono text-[11px] font-semibold tracking-[0.18em] text-[#45546D] uppercase">
                         {solution.category}
                       </span>
                     </div>
@@ -182,6 +195,11 @@ export const SolutionsSection: React.FC = () => {
                     <h3 className="font-display font-extrabold text-[clamp(1.75rem,2.9vw,2.4rem)] leading-[1.12] text-[#0B132B]">
                       {solution.name}
                     </h3>
+
+                    <p className="mt-3 text-[13.5px] leading-[1.6] text-[#526078] bg-white/80 border-l-2 border-[#087BF5] pl-3.5 py-1.5 rounded-r-lg">
+                      <strong className="text-[#0B132B] font-semibold">O desafio: </strong>
+                      {solution.problem}
+                    </p>
 
                     <p className="mt-4 text-[15.5px] leading-[1.74] text-[#45546D]">
                       {solution.description}
@@ -204,31 +222,34 @@ export const SolutionsSection: React.FC = () => {
                         href="#contato"
                         className="group inline-flex items-center gap-2 text-[13.5px] font-semibold text-[#087BF5] hover:text-[#0B132B] transition-colors"
                       >
-                        <span>Conhecer o {solution.name}</span>
+                        <span>Solicitar demonstração</span>
                         <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </a>
-
-                      {solution.externalUrl && (
-                        <a
-                          href={solution.externalUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="group inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0B132B] hover:bg-[#087BF5] text-[12.5px] font-semibold text-white transition-colors"
-                        >
-                          <span>{solution.externalLabel}</span>
-                          <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                        </a>
-                      )}
                     </div>
                   </div>
 
-                  {/* Signature Bespoke Visual Composition */}
+                  {/* Signature Bespoke Visual Composition + Video Slot */}
                   <div
-                    className={`lg:col-span-7 ${
+                    className={`lg:col-span-7 space-y-3 ${
                       reversed ? 'lg:order-1' : 'lg:order-2'
                     }`}
                   >
                     <VisualComponent />
+
+                    {/* Reserved Video Demonstration Strip */}
+                    <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-white border border-[#0B132B]/10 text-[#45546D] shadow-[0_2px_10px_rgba(11,19,43,0.03)]">
+                      <div className="flex items-center gap-2.5">
+                        <span className="w-7 h-7 rounded-lg bg-[#087BF5]/10 text-[#087BF5] flex items-center justify-center shrink-0">
+                          <Play className="w-3.5 h-3.5 fill-current" />
+                        </span>
+                        <span className="font-mono text-[11px] tracking-[0.04em]">
+                          {solution.videoLabel}
+                        </span>
+                      </div>
+                      <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#087BF5] shrink-0">
+                        Em breve
+                      </span>
+                    </div>
                   </div>
                 </article>
               </Reveal>

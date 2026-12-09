@@ -58,10 +58,10 @@ export const ProductIntelligenceVisual: React.FC = () => {
       <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/[0.08]">
         <div>
           <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#00B8E8]">
-            PORTFOLIO MATRIX // MODELO ILUSTRATIVO
+            PULSE · VISÃO DE CARTEIRA // MODELO ILUSTRATIVO
           </div>
           <div className="text-[14px] font-semibold text-white mt-0.5">
-            Evolução de Categorias &amp; Comparativo de Portfólio
+            Priorização de Clientes &amp; Oportunidades na Base
           </div>
         </div>
         <div className="flex items-center gap-1 bg-[#101B30] p-1 rounded-lg border border-white/[0.08]">
@@ -182,10 +182,10 @@ export const PricingIntelligenceVisual: React.FC = () => {
       <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/[0.08]">
         <div>
           <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#00B8E8]">
-            PRICING CORRIDOR // MODELO ILUSTRATIVO
+            PRISMA 360 · CONSOLIDAÇÃO DE MERCADO // MODELO ILUSTRATIVO
           </div>
           <div className="text-[14px] font-semibold text-white mt-0.5">
-            Curvas Competitivas &amp; Janela de Margem
+            Fontes Consolidadas → Preços, Concorrência &amp; Oportunidades Ocultas
           </div>
         </div>
         <div className="flex items-center gap-4 font-mono text-[10px] text-[#AAB5C5]">
@@ -686,8 +686,8 @@ export const FieldIntelligenceVisual: React.FC = () => {
   )
 }
 
-/* 05 — VERUS: Data Governance, Sanitization & Commercial Intelligence */
-export const VerusGovernanceVisual: React.FC = () => {
+/* 05 — GOVERNANÇA COMERCIAL: Data Governance, Sanitization & Commercial Intelligence */
+export const GovernanceVisual: React.FC = () => {
   return (
     <div className="relative rounded-2xl bg-[#0B132B] border border-[#0B132B]/12 p-5 sm:p-6 text-white shadow-[0_24px_60px_rgba(11,19,43,0.16)] overflow-hidden">
       <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/[0.08]">

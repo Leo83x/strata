@@ -25,12 +25,18 @@ export const Footer: React.FC = () => {
                 <StrataLogo size="sm" theme="dark" />
               </a>
               <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.24em] text-[#AAB5C5]/85">
-                SEE BEYOND DATA.{' '}
-                <span className="text-[#00B8E8]">LEAD WITH INTELLIGENCE.</span>
+                ALÉM DOS DADOS.{' '}
+                <span className="text-[#00B8E8]">LIDERE COM INTELIGÊNCIA.</span>
               </p>
             </div>
 
             <nav aria-label="Links institucionais" className="flex flex-wrap items-center gap-x-8 gap-y-3">
+              <a
+                href="#plataforma"
+                className="text-[13.5px] text-[#AAB5C5] hover:text-white transition-colors"
+              >
+                Plataforma
+              </a>
               <a
                 href="#solucoes"
                 className="text-[13.5px] text-[#AAB5C5] hover:text-white transition-colors"
@@ -38,16 +44,10 @@ export const Footer: React.FC = () => {
                 Soluções
               </a>
               <a
-                href="#tecnologia"
+                href="#visao"
                 className="text-[13.5px] text-[#AAB5C5] hover:text-white transition-colors"
               >
-                Tecnologia
-              </a>
-              <a
-                href="#empresa"
-                className="text-[13.5px] text-[#AAB5C5] hover:text-white transition-colors"
-              >
-                Empresa
+                Visão
               </a>
               <a
                 href="#contato"
